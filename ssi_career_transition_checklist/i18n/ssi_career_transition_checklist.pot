@@ -458,6 +458,13 @@ msgid "For manual items: tick when the item is completed."
 msgstr ""
 
 #. module: ssi_career_transition_checklist
+#: model:ir.model.fields,help:ssi_career_transition_checklist.field_career_transition_checklist__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_career_transition_checklist
 #: model:ir.model.fields,field_description:ssi_career_transition_checklist.field_career_transition_checklist__id
 #: model:ir.model.fields,field_description:ssi_career_transition_checklist.field_career_transition_checklist_item__id
 #: model:ir.model.fields,field_description:ssi_career_transition_checklist.field_career_transition_checklist_type__id
@@ -711,6 +718,16 @@ msgid "Parent checklist type that owns this template item."
 msgstr ""
 
 #. module: ssi_career_transition_checklist
+#: model:ir.model.fields,help:ssi_career_transition_checklist.field_career_transition_checklist__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+
+#. module: ssi_career_transition_checklist
 #: model:ir.model.fields,field_description:ssi_career_transition_checklist.field_career_transition_checklist__policy_template_id
 msgid "Policy Template"
 msgstr ""
@@ -924,4 +941,14 @@ msgstr ""
 #. module: ssi_career_transition_checklist
 #: model:ir.model.fields,help:ssi_career_transition_checklist.field_career_transition_checklist_item__status_ok
 msgid "Whether this checklist item is completed."
+msgstr ""
+
+#. module: ssi_career_transition_checklist
+#: model:ir.model.fields,help:ssi_career_transition_checklist.field_career_transition_checklist__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
